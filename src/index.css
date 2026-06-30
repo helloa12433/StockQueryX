@@ -1,0 +1,255 @@
+/* ============================================
+   StockQueryX — Design Tokens & Global Resets
+   Theme System: dark (default), light, blue
+   ============================================ */
+
+/* ---- Dark Theme (Default) ---- */
+:root,
+[data-theme="dark"] {
+  /* Background — neutral charcoal, not blue-tinted */
+  --bg-primary: #111111;
+  --bg-secondary: #171717;
+  --bg-tertiary: #1c1c1c;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-glass: rgba(255, 255, 255, 0.04);
+  --bg-glass-hover: rgba(255, 255, 255, 0.065);
+  --bg-input: rgba(255, 255, 255, 0.05);
+  --bg-input-focus: rgba(255, 255, 255, 0.08);
+  --bg-elevated: #1e1e1e;
+
+  /* Accent — monochrome white for professional Dark Theme */
+  --accent: #ffffff;
+  --accent-light: #f3f4f6;
+  --accent-muted: #d1d5db;
+  --accent-subtle: rgba(255, 255, 255, 0.08);
+  --accent-border: rgba(255, 255, 255, 0.15);
+  
+  /* Secondary accent - monochrome instead of green */
+  --accent-secondary: #e5e7eb;
+  --accent-secondary-light: #ffffff;
+  --accent-secondary-subtle: rgba(255, 255, 255, 0.05);
+  
+  --accent-danger: #dc2626;
+  --accent-danger-subtle: rgba(220, 38, 38, 0.1);
+  --accent-warn: #d97706;
+
+  --btn-primary-text: #000000;
+
+  /* Text — clean neutrals */
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-muted: #9ca3af;
+  --text-dim: #6b7280;
+
+  /* Borders — subtle, no glow */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.14);
+  --border-active: rgba(37, 99, 235, 0.4);
+
+  /* Shadows — soft, realistic */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+
+  /* Gradients — extremely subtle, no neon */
+  --gradient-mesh: radial-gradient(ellipse at 20% 50%, rgba(37, 99, 235, 0.03) 0%, transparent 50%),
+                   radial-gradient(ellipse at 80% 20%, rgba(37, 99, 235, 0.02) 0%, transparent 50%);
+
+  /* Nav */
+  --nav-bg: rgba(17, 17, 17, 0.88);
+}
+
+/* ---- Light Theme ---- */
+[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #fafafa;
+  --bg-tertiary: #f5f5f5;
+  --bg-card: rgba(0, 0, 0, 0.02);
+  --bg-glass: rgba(0, 0, 0, 0.025);
+  --bg-glass-hover: rgba(0, 0, 0, 0.04);
+  --bg-input: rgba(0, 0, 0, 0.04);
+  --bg-input-focus: rgba(0, 0, 0, 0.06);
+  --bg-elevated: #ffffff;
+
+  /* Accent - monochrome black for professional Light Theme */
+  --accent: #000000;
+  --accent-light: #111827;
+  --accent-muted: #374151;
+  --accent-subtle: rgba(0, 0, 0, 0.04);
+  --accent-border: rgba(0, 0, 0, 0.1);
+  
+  /* Secondary accent - monochrome instead of green */
+  --accent-secondary: #374151;
+  --accent-secondary-light: #111827;
+  --accent-secondary-subtle: rgba(0, 0, 0, 0.04);
+  
+  --accent-danger: #dc2626;
+  --accent-danger-subtle: rgba(220, 38, 38, 0.06);
+  --accent-warn: #d97706;
+
+  --btn-primary-text: #ffffff;
+
+  --text-primary: #111111;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --text-dim: #9ca3af;
+
+  --border: rgba(0, 0, 0, 0.08);
+  --border-hover: rgba(0, 0, 0, 0.14);
+  --border-active: rgba(37, 99, 235, 0.35);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.1);
+
+  --gradient-mesh: radial-gradient(ellipse at 20% 50%, rgba(37, 99, 235, 0.02) 0%, transparent 50%),
+                   radial-gradient(ellipse at 80% 20%, rgba(37, 99, 235, 0.015) 0%, transparent 50%);
+
+  --nav-bg: rgba(255, 255, 255, 0.88);
+}
+
+/* Removed Blue Theme as per professional UI standards */
+
+/* ============================================
+   Shared Tokens (theme-independent)
+   ============================================ */
+:root {
+  /* Spacing */
+  --section-gap: 6rem;
+  --container-max: 1536px;
+  --container-padding: 1.5rem;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+
+  /* Z-index */
+  --z-bg: 0;
+  --z-content: 1;
+  --z-card: 2;
+  --z-nav: 100;
+}
+
+/* ============================================
+   Global Resets
+   ============================================ */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-synthesis: none;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent-light);
+  text-decoration: none;
+  transition: color var(--duration-fast) ease;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+img, video {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+::selection {
+  background: var(--accent-border);
+  color: var(--text-primary);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.4);
+}
+
+/* Light theme scrollbar */
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-gap: 4.5rem;
+    --container-padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-gap: 3.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

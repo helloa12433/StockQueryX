@@ -1,0 +1,240 @@
+/* ============================================
+   StockQueryX — Component Styles
+   Clean, minimal, no neon/glow
+   ============================================ */
+
+/* ---- Container ---- */
+.sqx-container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.sqx-section {
+  padding: var(--section-gap) 0;
+  position: relative;
+}
+
+/* ---- Section Headers ---- */
+.sqx-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-light);
+  margin-bottom: 0.75rem;
+  padding: 0.3125rem 0.75rem;
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+}
+
+.sqx-section-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.sqx-section-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 640px;
+  line-height: 1.65;
+}
+
+/* ---- Accent Text — replaces gradient-text ---- */
+.sqx-accent-text {
+  color: var(--accent-light);
+}
+
+/* Kept for backward compat but restyled to simple accent color */
+.sqx-gradient-text {
+  color: var(--accent-light);
+  -webkit-text-fill-color: var(--accent-light);
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+}
+
+/* ---- Glass Card — toned down ---- */
+.sqx-glass-card {
+  background: var(--bg-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+  transition: all var(--duration-normal) var(--ease-out);
+  position: relative;
+}
+
+.sqx-glass-card:hover {
+  background: var(--bg-glass-hover);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ---- Buttons ---- */
+.sqx-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all var(--duration-normal) ease;
+  white-space: nowrap;
+}
+
+.sqx-btn:active {
+  transform: scale(0.97);
+}
+
+.sqx-btn-primary {
+  background: var(--accent);
+  color: var(--btn-primary-text);
+  box-shadow: var(--shadow-sm);
+}
+
+.sqx-btn-primary:hover {
+  background: var(--accent-muted);
+  box-shadow: var(--shadow-md);
+}
+
+.sqx-btn-success {
+  background: var(--accent-secondary);
+  color: var(--btn-primary-text);
+  box-shadow: var(--shadow-sm);
+}
+
+.sqx-btn-success:hover {
+  background: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.sqx-btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.sqx-btn-ghost:hover {
+  background: var(--bg-glass);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.sqx-btn-lg {
+  padding: 0.875rem 2rem;
+  font-size: 1.0625rem;
+  border-radius: var(--radius-lg);
+}
+
+.sqx-btn-full {
+  width: 100%;
+}
+
+/* ---- Inputs ---- */
+.sqx-input,
+.sqx-select,
+.sqx-textarea {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all var(--duration-normal) ease;
+  outline: none;
+}
+
+.sqx-input:focus,
+.sqx-select:focus,
+.sqx-textarea:focus {
+  border-color: var(--border-active);
+  background: var(--bg-input-focus);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+
+.sqx-input::placeholder,
+.sqx-textarea::placeholder {
+  color: var(--text-dim);
+}
+
+.sqx-textarea {
+  resize: vertical;
+  font-family: var(--font-mono);
+  line-height: 1.6;
+  min-height: 90px;
+}
+
+.sqx-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23737373' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2.25rem;
+}
+
+.sqx-select option {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.sqx-input-label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3125rem;
+}
+
+/* ---- Badge ---- */
+.sqx-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background: var(--accent-subtle);
+  color: var(--accent-light);
+  border: 1px solid var(--accent-border);
+}
+
+.sqx-badge-green {
+  background: var(--accent-subtle);
+  color: var(--accent-light);
+  border-color: var(--accent-border);
+}
+
+/* ---- Divider ---- */
+.sqx-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+  border: none;
+  margin: 2.5rem 0;
+}
+
+/* ---- Responsive ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
